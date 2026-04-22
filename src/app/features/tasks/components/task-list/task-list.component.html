@@ -1,0 +1,48 @@
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <div>
+      <h2>Task Dashboard</h2>
+      <p class="sub-title">
+        {{ isCompletedView ? 'Completed Tasks' : 'All Tasks' }}
+      </p>
+    </div>
+
+    <button mat-raised-button color="primary" (click)="openForm()">
+      + Add Task
+    </button>
+  </div>
+
+  <!-- Filters -->
+  <div class="filters">
+    <mat-form-field appearance="outline">
+      <mat-label>Filter by Status</mat-label>
+      <mat-select [(ngModel)]="filter">
+        <mat-option value="All">All</mat-option>
+        <mat-option value="Pending">Pending</mat-option>
+        <mat-option value="In Progress">In Progress</mat-option>
+        <mat-option value="Completed">Completed</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+
+  <!-- Task Summary -->
+  <app-task-summary [tasks]="tasks"></app-task-summary>
+
+  <!-- Task View -->
+  <div class="task-grid">
+    <app-task-card
+      *ngFor="let task of filteredTasks()"
+      [task]="task"
+      (edit)="openForm(task)"
+      (delete)="deleteTask($event)">
+    </app-task-card>
+  </div>
+
+  <!-- Empty Data -->
+  <div *ngIf="filteredTasks().length === 0" class="empty">
+    No tasks found
+  </div>
+
+</div>

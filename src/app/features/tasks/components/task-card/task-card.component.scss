@@ -1,0 +1,72 @@
+.task-card {
+  border-radius: 12px;
+  padding: 10px;
+  transition: 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h3 {
+    margin: 0;
+    font-size: 18px;
+  }
+}
+
+.desc {
+  color: #555;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.date {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: #666;
+}
+
+.calendar-icon {
+  font-size: 18px;
+}
+
+.actions button {
+  margin-left: 5px;
+}
+
+/* Status colors */
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.Pending {
+  background: #eee;
+  color: #555;
+}
+
+.In-Progress {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.Completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}

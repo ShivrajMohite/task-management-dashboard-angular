@@ -1,0 +1,28 @@
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.spacer {
+  flex: 1;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+.active-link {
+  border-bottom: 2px solid white;
+}
+
+.page-container {
+  padding: 20px;
+}

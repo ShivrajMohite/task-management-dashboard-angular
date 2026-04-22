@@ -1,0 +1,28 @@
+<mat-card class="task-card">
+
+  <div class="card-header">
+    <h3>{{ task.title }}</h3>
+    <span class="status" [ngClass]="task.status.replace(' ', '-')">
+      {{ task.status }}
+    </span>
+  </div>
+
+  <p class="desc">{{ task.description || 'No description' }}</p>
+
+  <div class="footer">
+    <div class="date">
+      <mat-icon class="calendar-icon">calendar_today</mat-icon>
+      <span>{{ task.dueDate | date }}</span>
+    </div>
+
+    <div class="actions">
+      <button mat-icon-button color="primary" (click)="edit.emit(task)">
+        <mat-icon>edit</mat-icon>
+      </button>
+      <button mat-icon-button color="warn" (click)="delete.emit(task.id)">
+        <mat-icon>delete</mat-icon>
+      </button>
+    </div>
+  </div>
+
+</mat-card>

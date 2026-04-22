@@ -1,0 +1,25 @@
+.summary {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.box {
+  flex: 1;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+}
+
+.pending {
+  background: #9e9e9e;
+}
+
+.progress {
+  background: #2196f3;
+}
+
+.completed {
+  background: #4caf50;
+}
